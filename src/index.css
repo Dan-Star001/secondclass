@@ -13,34 +13,3 @@
     margin-top: 20px; 
     gap: 50px;
   }
-
-  .nav {
-    background-color: tomato;
-  }
-
-  .cardImg {
-      transition: transform 0.5s ease-in-out;
-  }
-
-  .button {
-      /* transition: display 5s ease-in-out; */
-      visibility: hidden;
-      opacity: 0; 
-      transition:  opacity 1s ease-in-out, visibility 0s 0.5s; 
-  }
-
-
-  .cards:hover {
-    .cardImg {
-      transform: scale(1.05);
-    }
-
-    .button {
-      /* display: block !important; */
-      visibility: visible;
-      opacity: 1;
-      transition-delay: 0s;
-    }
-  
-}
-

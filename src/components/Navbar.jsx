@@ -1,14 +1,12 @@
 import React from 'react'
-// import myLogo from "../assets/logo.png"
-// import Naira from "../assets/NG.png"
-// import dropDown from "../assets/dropdown.png"
-import logo from '../assets/logo.png'
-import { Link } from 'react-router-dom'
+import myLogo from "../assets/logo.png"
+import Naira from "../assets/NG.png"
+import dropDown from "../assets/dropdown.png"
 
 const Navbar = () => {
     return (
         <>
-            {/* <div className='navbar-div'>
+            <div className='navbar-div'>
                 <img src={myLogo} style={{width:"140px"}} alt="" />
                 <ul style={{listStyle: "none", fontSize: "18px", fontWeight: 400}}>
                     <li style={{display:"inline-block", marginLeft: "50px", cursor: "pointer"}}>Personal</li>
@@ -25,17 +23,6 @@ const Navbar = () => {
                     </div>
                     <img src={dropDown} alt="" style={{width:"20px"}}/>
                 </div>
-            </div> */}
-
-
-            <div className='nav' style={{display: 'flex',alignItems: 'center', justifyContent: 'space-between', padding: '20px 100px 0'}}>
-                <img src={logo} alt="" />
-                <ul style={{listStyle: 'none'}}>
-                    <li style={{ display: 'inline-block', marginLeft: '40px'}}><Link to="/">Home</Link></li>
-                    <li style={{ display: 'inline-block', marginLeft: '40px'}}><Link to="/about">About</Link></li>
-                    <li style={{ display: 'inline-block', marginLeft: '40px'}}><Link to="/contact">Contact</Link></li>
-                    <li style={{ display: 'inline-block', marginLeft: '40px'}}><Link to="/service">Services</Link></li>
-                </ul>
             </div>
         </>
     )

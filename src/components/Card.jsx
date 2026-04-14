@@ -1,35 +1,21 @@
 import React from 'react'
-import style from "./Card.module.css";
-import { ToastContainer, toast, Flip } from 'react-toastify';
 
-
-const Card = ({imgUrl, altImg, title, description, crossedPrice}) => {
-    const log = () => {
-        // console.log(title);
-        // alert()
-        toast.info(`My name is ${title} and I cost ${description} now. The initial price was ${crossedPrice}.`, {
-        position: "top-right",
-        autoClose: 1000,
-        hideProgressBar: false,
-        closeOnClick: true,
-        pauseOnHover: true,
-        draggable: true,
-        progress: 1,
-        theme: "colored",
-        transition: Flip,
-        });
-    }
-    
-
+const Card = () => {
     return (
         <>
-            <div className={`px-3 py-3 cards`} style={{width: '15%'}} >
-                <img src={imgUrl} className="cardImg card-img-top" alt={altImg}/>
-                <div className="">
-                    <h5 className="card-title my-3">{title}</h5>
-                    <p className="card-text mb-1">{description}</p>
-                    <p className='text-decoration-line-through' style={{color: "#75757a"}}>{crossedPrice}</p>
-                    <button id='btn' className={`btn btn-success px-2 py-3 button`} onClick={log}>Add to Cart</button>
+            <button className="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+            Toggle static offcanvas
+            </button>
+
+            <div className="offcanvas offcanvas-start" data-bs-backdrop="static" tabIndex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+                <div className="offcanvas-header">
+                    <h5 className="offcanvas-title" id="staticBackdropLabel">Offcanvas</h5>
+                    <button type="button" className="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div className="offcanvas-body">
+                    <div>
+                    I will not close if you click outside of me.
+                    </div>
                 </div>
             </div>
         </>
